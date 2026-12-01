@@ -53,3 +53,11 @@ result = np.matmul(A, B)
 
 print("\nMatrix Multiplication:")
 print(result)
+# Additional NumPy Operations
+
+numbers = np.array([10, 20, 30, 40, 50])
+
+print("\nMinimum:", np.min(numbers))
+print("Maximum:", np.max(numbers))
+print("Sum:", np.sum(numbers))
+print("Mean:", np.mean(numbers))

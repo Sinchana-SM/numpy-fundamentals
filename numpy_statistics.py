@@ -35,3 +35,10 @@ print(correlation)
 # Display column names
 print("\nColumns:")
 print(numeric_data.columns.tolist())
+# Dataset information
+print("\nDataset Information:")
+print("Number of rows:", data.shape[0])
+print("Number of columns:", data.shape[1])
+
+print("\nMissing Values:")
+print(data.isnull().sum())
